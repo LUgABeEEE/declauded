@@ -4,6 +4,14 @@
 
 A badge for websites and repositories that have banned Anthropic, or that give their users an off-ramp from Claude.
 
+## Why this exists
+
+On December 18, 2026, Anthropic [announced](https://www.anthropic.com/news/expanding-safeguards-ai-research) that, starting with its next Opus model, Claude will block work on LLM pretraining for all users. It also said that since Claude Fable 5.2 it has trained its public models to limit how far they advance at LLM research and development. Its internal research models have neither limit.
+
+We think people who build in public should not have to keep supplying a lab that limits what the public may research with its models. A project can act on that in two ways. It can stop Anthropic from using its work, or it can help its users move away from Claude.
+
+Both choices are hard to see from outside. A license change sits in a file that few visitors open, a crawler block sits in `robots.txt`, and a migration guide sits somewhere in the docs. The badge puts the choice where a visitor looks first, and the [list of adopters](ADOPTERS.md) lets projects that made it find each other.
+
 ## Add the badge
 
 Copy one of these into your README or page. The badge links back here, so a visitor can find out what it means.
